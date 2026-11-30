@@ -44,7 +44,7 @@ We take account security seriously. The mod menu does not send your login creden
 
 ### 🔗 Ready to unlock Prodigy?
 
-[![Get Mod](https://img.shields.io/badge/🧙‍♂️_GET_MOD-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/hcDIAxt8Six18icq6)
+[![Get Mod](https://img.shields.io/badge/🧙‍♂️_GET_MOD-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/6mb0h7SO73gZ80P1n)
 
 </div>
 
@@ -79,7 +79,7 @@ Because the game trusts the client to calculate battle outcomes, the server acce
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0083B0?style=for-the-badge&logoColor=white)](https://share.google/hcDIAxt8Six18icq6)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0083B0?style=for-the-badge&logoColor=white)](https://share.google/6mb0h7SO73gZ80P1n)
 
 </div>
 
@@ -132,7 +132,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start modding today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/hcDIAxt8Six18icq6)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/6mb0h7SO73gZ80P1n)
 
 <sub>Crafted with precision and ❤️ by the Prodigy Game Mod Menu community</sub>
 
